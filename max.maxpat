@@ -69,7 +69,7 @@
 					"numinlets" : 1,
 					"numoutlets" : 0,
 					"patching_rect" : [ 602.0, 548.0, 138.0, 22.0 ],
-					"text" : "udpsend 127.0.0.1 9999"
+					"text" : "udpsend 127.0.0.1 7400"
 				}
 
 			}
@@ -81,7 +81,7 @@
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
 					"patching_rect" : [ 664.0, 417.0, 64.0, 22.0 ],
-					"text" : "/light 3300"
+					"text" : "/light 1157"
 				}
 
 			}
@@ -116,8 +116,8 @@
 					"numinlets" : 2,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 623.0, 119.0, 112.0, 22.0 ],
-					"text" : "baud 115200 port d"
+					"patching_rect" : [ 623.0, 119.0, 115.0, 22.0 ],
+					"text" : "baud 115200, port d"
 				}
 
 			}
@@ -223,7 +223,7 @@
 			}
 , 			{
 				"patchline" : 				{
-					"destination" : [ "obj-11", 0 ],
+					"destination" : [ "obj-11", 1 ],
 					"source" : [ "obj-2", 0 ]
 				}
 
